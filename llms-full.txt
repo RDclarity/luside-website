@@ -600,3 +600,19 @@ Die Teilnahmegebühr geben wir mit der Terminbestätigung bekannt.
 INTERESSE ANMELDEN
 ### Sei dabei.
 Trag dich unverbindlich ein. Wir informieren dich, sobald Termin und Ort feststehen — ohne Verpflichtung.
+
+## Wissensarchiv
+
+- [Wissensarchiv – Übersicht](https://lusides.com/wissen/): Praxisartikel für KMU und Familienbetriebe; Checklisten und Vorlagen kostenlos für Mitglieder (Freischaltung per E-Mail).
+- [Büroprozesse automatisieren: Was sich in KMU wirklich lohnt](https://lusides.com/wissen/automatisierung-buero-kmu.html): Büroprozesse automatisieren: Welche Abläufe in KMU sich lohnen – von Angeboten über Rechnungen bis Terminvergabe – und wie du sauber startest.
+- [Digitalisierung KMU: Der Fahrplan in 5 Stufen](https://lusides.com/wissen/digitalisierung-kmu-fahrplan.html): Digitalisierung im KMU ohne Stückwerk: Bestandsaufnahme, Prioritäten und ein Fahrplan in 5 Stufen – plus die typischen Fehler, die du vermeiden solltest.
+- [Kennzahlen für KMU: Was Inhaber wirklich steuern sollten](https://lusides.com/wissen/kennzahlen-kmu.html): Kennzahlen für KMU ohne Zahlenfriedhof: Umsatz, Deckungsbeitrag, Liquidität, Auftragsbestand und Produktivität verständlich erklärt und richtig genutzt.
+- [KI im Unternehmen einführen: Leitfaden für KMU in 6 Schritten](https://lusides.com/wissen/ki-im-unternehmen-einfuehren.html): KI im Unternehmen einführen, ohne sich zu verzetteln: Anwendungsfälle finden, klein starten, Daten schützen, Team mitnehmen. Praxisleitfaden für KMU.
+- [Leadgenerierung für KMU: planbar Anfragen statt Zufall](https://lusides.com/wissen/leadgenerierung-kmu.html): Leadgenerierung für KMU ohne Zufall: Zielgruppe schärfen, Angebot klären, passende Kanäle wählen und konsequent nachfassen. Praxisnah erklärt.
+- [Liquiditätsplanung für KMU: die 13-Wochen-Vorschau](https://lusides.com/wissen/liquiditaetsplanung-kmu.html): Liquiditätsplanung für KMU: Mit einer rollierenden 13-Wochen-Vorschau erkennst du Engpässe früh und triffst Entscheidungen, bevor es eng wird.
+- [Onboarding neuer Mitarbeiter im KMU: Einarbeitung mit System](https://lusides.com/wissen/onboarding-neue-mitarbeiter.html): Onboarding neuer Mitarbeiter im KMU planen: vor dem ersten Tag, erste Woche, erste 90 Tage. So bleiben gute Leute und sind schneller produktiv.
+- [Onlineshop und Warenwirtschaft verbinden: So läuft alles zusammen](https://lusides.com/wissen/onlineshop-warenwirtschaft-anbinden.html): Onlineshop und Warenwirtschaft verbinden: Wie Shop, Lager, ERP und Buchhaltung zusammenspielen, Shopify vs. WooCommerce und typische Fehler.
+- [Positionierung im Unternehmen: Wie KMU unverwechselbar werden](https://lusides.com/wissen/positionierung-kmu.html): Positionierung im Unternehmen: Warum viele KMU austauschbar wirken und wie du in klaren Schritten eine Positionierung findest, die Kunden verstehen.
+- [Prozesse dokumentieren im KMU: 7 Schritte ohne Bürokratie](https://lusides.com/wissen/prozesse-dokumentieren.html): Prozesse dokumentieren ohne Papierberge: So hältst du Abläufe im KMU in 7 Schritten fest, die dein Team wirklich nutzt. Praxisnah und sofort umsetzbar.
+- [Unternehmen unabhängig vom Inhaber machen: So gelingt es](https://lusides.com/wissen/unternehmen-ohne-chef.html): Alles landet bei dir? So machst du dein Unternehmen unabhängig vom Inhaber: Verantwortung verteilen, Entscheidungsrechte klären, Stellvertretung aufbauen.
+- [Unternehmensnachfolge im Familienbetrieb: Wissen, Rollen, Systeme](https://lusides.com/wissen/unternehmensnachfolge-generationenwechsel.html): Unternehmensnachfolge im Familienbetrieb organisatorisch und digital vorbereiten: Wissen sichern, Rollen klären, Systeme übergeben. Mit Praxisfahrplan.

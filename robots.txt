@@ -6,87 +6,104 @@ User-agent: *
 Allow: /
 Disallow: /admin.html
 Disallow: /projektbogen.html
+Disallow: /dl/
 
 # Suchmaschinen
 User-agent: Googlebot
 Allow: /
 Disallow: /admin.html
 Disallow: /projektbogen.html
+Disallow: /dl/
 
 User-agent: Bingbot
 Allow: /
 Disallow: /admin.html
 Disallow: /projektbogen.html
+Disallow: /dl/
 
 # KI-Suche & KI-Assistenten
 User-agent: OAI-SearchBot
 Allow: /
 Disallow: /admin.html
 Disallow: /projektbogen.html
+Disallow: /dl/
 
 User-agent: ChatGPT-User
 Allow: /
 Disallow: /admin.html
 Disallow: /projektbogen.html
+Disallow: /dl/
 
 User-agent: GPTBot
 Allow: /
 Disallow: /admin.html
 Disallow: /projektbogen.html
+Disallow: /dl/
 
 User-agent: ClaudeBot
 Allow: /
 Disallow: /admin.html
 Disallow: /projektbogen.html
+Disallow: /dl/
 
 User-agent: Claude-User
 Allow: /
 Disallow: /admin.html
 Disallow: /projektbogen.html
+Disallow: /dl/
 
 User-agent: Claude-SearchBot
 Allow: /
 Disallow: /admin.html
 Disallow: /projektbogen.html
+Disallow: /dl/
 
 User-agent: anthropic-ai
 Allow: /
 Disallow: /admin.html
 Disallow: /projektbogen.html
+Disallow: /dl/
 
 User-agent: PerplexityBot
 Allow: /
 Disallow: /admin.html
 Disallow: /projektbogen.html
+Disallow: /dl/
 
 User-agent: Perplexity-User
 Allow: /
 Disallow: /admin.html
 Disallow: /projektbogen.html
+Disallow: /dl/
 
 User-agent: Google-Extended
 Allow: /
 Disallow: /admin.html
 Disallow: /projektbogen.html
+Disallow: /dl/
 
 User-agent: Applebot
 Allow: /
 Disallow: /admin.html
 Disallow: /projektbogen.html
+Disallow: /dl/
 
 User-agent: Applebot-Extended
 Allow: /
 Disallow: /admin.html
 Disallow: /projektbogen.html
+Disallow: /dl/
 
 User-agent: Meta-ExternalAgent
 Allow: /
 Disallow: /admin.html
 Disallow: /projektbogen.html
+Disallow: /dl/
 
 User-agent: CCBot
 Allow: /
 Disallow: /admin.html
 Disallow: /projektbogen.html
+Disallow: /dl/
 
 Sitemap: https://lusides.com/sitemap.xml

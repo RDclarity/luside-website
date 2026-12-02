@@ -189,6 +189,39 @@
   }
 
   // ---------- Anfragen / Newsletter / Besucher ----------
+  // ---------- Mitglieder Wissensarchiv ----------
+  function renderMembers(rows){
+    badge('bMembers', rows.filter(function(r){ return r.status !== 'kontaktiert'; }).length);
+    $('membersCount').textContent = rows.length + ' Mitglieder · ' + rows.filter(function(r){ return r.verified_at; }).length + ' bestätigt';
+    if(!rows.length){ $('membersBody').innerHTML = '<tr class="empty-row"><td colspan="7">Noch keine Mitglieder.</td></tr>'; return; }
+    $('membersBody').innerHTML = rows.map(function(r){
+      return '<tr>'
+        + '<td class="primary nowrap" data-label="">' + fmtDate(r.created_at, true) + '</td>'
+        + '<td data-label="E-Mail"><a href="mailto:' + esc(encodeURIComponent(r.email || '')) + '">' + esc(r.email) + '</a></td>'
+        + '<td data-label="Name">' + esc(r.name || '—') + '</td>'
+        + '<td data-label="Über Artikel">' + (r.source_slug ? '<a href="wissen/' + esc(r.source_slug) + '.html" target="_blank" rel="noopener">' + esc(r.source_slug) + '</a>' : 'Übersicht') + '</td>'
+        + '<td data-label="Bestätigt" class="' + (r.verified_at ? 'tag-yes' : 'tag-no') + '">' + (r.verified_at ? 'Ja' : 'Nein') + '</td>'
+        + '<td class="nowrap" data-label="Zuletzt aktiv">' + (r.last_seen ? fmtDate(r.last_seen, true) : '—') + '</td>'
+        + '<td data-label="Status"><select class="mb-status" data-id="' + esc(r.id) + '"><option value="neu"' + (r.status !== 'kontaktiert' ? ' selected' : '') + '>Neu</option><option value="kontaktiert"' + (r.status === 'kontaktiert' ? ' selected' : '') + '>Kontaktiert</option></select></td>'
+        + '</tr>';
+    }).join('');
+  }
+  $('membersBody').addEventListener('change', function(e){
+    var sel = e.target.closest('.mb-status'); if(!sel) return;
+    sel.disabled = true;
+    client.from('members').update({ status: sel.value }).eq('id', sel.getAttribute('data-id')).then(function(res){
+      sel.disabled = false;
+      if(res.error){ alert('Speichern fehlgeschlagen.'); return; }
+      loadMembers();
+    });
+  });
+  function loadMembers(){
+    client.from('members').select('id, created_at, email, name, source_slug, verified_at, last_seen, status').order('created_at', { ascending: false }).limit(1000).then(function(res){
+      if(res.error){ $('membersBody').innerHTML = '<tr class="empty-row"><td colspan="7">Fehler beim Laden.</td></tr>'; return; }
+      renderMembers(res.data || []);
+    });
+  }
+
   // ---------- Leistungsfolder-Downloads ----------
   function renderFolder(rows){
     badge('bFolder', rows.filter(function(r){ return r.status !== 'kontaktiert'; }).length);
@@ -334,6 +367,7 @@
     if(window.lusidesAdminAnalytics) window.lusidesAdminAnalytics.load(client);
     loadWithdrawals();
     loadFolder();
+    loadMembers();
   }
 
   // ---------- Login ----------
